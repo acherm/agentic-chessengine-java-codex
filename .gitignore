@@ -1,0 +1,7 @@
+
+# --- agentic-chessengine ignore (auto-added) ---
+target/
+build/
+*.class
+*.jar
+.gradle/
